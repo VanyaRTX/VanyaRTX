@@ -12,7 +12,7 @@ Focused on modular gameplay systems, decoupled Blueprint/C++ architecture, enemy
 | --- | --- | --- |
 | [`ue5-combat-ai-cpp`](https://github.com/VanyaRTX/ue5-combat-ai-cpp) | UE 5.7 modular C++ & Blueprints combat prototype: decoupled `UActorComponent` stats/combat, `UInterface` damage flow, Sight Perception + Behavior Tree AI, and zero-Tick event-driven UMG HUD. | `UE 5.7`, `C++`, `Blueprints`, `Behavior Trees`, `AIPerception`, `UMG` |
 | [`red-balloon-ue5`](https://github.com/VanyaRTX/red-balloon-ue5) | 3-level First-Person Action Shooter gameplay logic: modular weapon hierarchy, hazard traps, Stat/XP Actor Components, and enemy/Boss Behavior Tree AI. | `UE 5`, `Blueprints`, `Behavior Trees`, `NavMesh`, `UMG` |
-| [`there-is-no-escape-ue5`](https://github.com/VanyaRTX/there-is-no-escape-ue5) | Technical case study for a shipped psychological survival thriller (Team Lead of 6, Windows & macOS, Itch.io 5.0/5): stress state machine, progressive paranoia, and dynamic audio. | `UE 5`, `Blueprints`, `UMG`, `State Machine`, `Dynamic Audio` |
+| [`TrueRaho/NoSleep_Studio`](https://github.com/TrueRaho/NoSleep_Studio) | *There is no Escape* — shipped psychological survival thriller (Team Lead of 6, Windows & macOS, Itch.io 5.0/5): stress state machine, progressive paranoia, and dynamic audio. | `UE 5`, `Blueprints`, `UMG`, `State Machine`, `Dynamic Audio` |
 
 ---
 
